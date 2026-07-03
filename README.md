@@ -1,2 +1,2 @@
 # trello
-Adequação da planilha de excel para o trello.
+Diante da necessidade de transformar os dados do trello para planilhas de excel adequadas e analisar o desempenho dos funcionários do setor, este código modifica o planilhas do google para que a exportação do trello vire um arquivo com: uma planilha organizada e sem repetir as informações de cada projeto existente no banco de dados, uma segunda aba com filtros para os funcionários identificarem andamento do projeto e com quem está cada um deles e, por fim, uma terceira aba que permite uma comparação das entregas de cada um com um gráfico que marca os meses.
