@@ -35,7 +35,7 @@ Google Apps Script (JavaScript), Google Sheets, fórmulas de planilha e gráfico
 
 ### Como funciona
 
-O arquivo histórico [trello.py](trello.py) contém código **JavaScript para Google Apps Script**, apesar da extensão do arquivo. Não deve ser executado como Python.
+O arquivo [trello.gs](trello.gs) contém código **JavaScript para Google Apps Script**. A extensão foi corrigida para refletir a linguagem utilizada. Não deve ser executado como Python.
 
 A versão utiliza uma planilha com cabeçalhos específicos da exportação original (incluindo List, Members e Custom fields). O script modifica a primeira aba, excluindo linhas e colunas, e recria o conteúdo das abas de análise. Não execute em uma planilha original de produção: utilize uma cópia de teste com dados fictícios. A adaptação a outros formatos CSV, equipes ou anos exige revisão da configuração e dos cálculos.
 
@@ -61,7 +61,7 @@ A Google Sheets automation project designed to convert Trello exports into struc
 
 Google Apps Script (JavaScript), Google Sheets, spreadsheet formulas and charts. AI-assisted development, with requirements definition, business-rule review, testing and refinement.
 
-The historical file has a .py extension but contains Apps Script, not Python. It modifies its input spreadsheet and depends on a particular export schema and team configuration. Use synthetic data in a separate test spreadsheet. The illustration above is a portfolio mockup, not an actual operational screenshot or measured result.
+The source file [trello.gs](trello.gs) uses Apps Script (JavaScript), not Python. It modifies its input spreadsheet and depends on a particular export schema and team configuration. Use synthetic data in a separate test spreadsheet. The illustration above is a portfolio mockup, not an actual operational screenshot or measured result.
 
 ---
 
